@@ -1,0 +1,15 @@
+{
+    "files.associations": {
+        "uvm_ioctl.h": "c",
+        "*.tcc": "c",
+        "array": "c",
+        "memory": "c",
+        "istream": "c",
+        "functional": "c",
+        "tuple": "c",
+        "utility": "c",
+        "uvm_va_space.h": "c",
+        "uvm_perf_events.h": "c",
+        "uvm_ats_faults.h": "c"
+    }
+}

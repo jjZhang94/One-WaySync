@@ -1,0 +1,9 @@
+{
+    "files.associations": {
+        "uvm_va_space.h": "c",
+        "uvm_va_space_mm.h": "c",
+        "thread": "cpp",
+        "iostream": "cpp",
+        "iosfwd": "cpp"
+    }
+}

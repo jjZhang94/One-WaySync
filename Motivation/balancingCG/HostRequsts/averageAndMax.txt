@@ -1,0 +1,34 @@
+Average WaitingRequest for 5_100.txt: 4.45
+Maximum WaitingRequest for 5_100.txt: 8
+Average WaitingRequest for 6_100.txt: 4.15
+Maximum WaitingRequest for 6_100.txt: 8
+Average WaitingRequest for 7_100.txt: 7.33
+Maximum WaitingRequest for 7_100.txt: 16
+Average WaitingRequest for 8_100.txt: 8.28
+Maximum WaitingRequest for 8_100.txt: 16
+Average WaitingRequest for 9_100.txt: 14.77
+Maximum WaitingRequest for 9_100.txt: 32
+Average WaitingRequest for 10_100.txt: 15.65
+Maximum WaitingRequest for 10_100.txt: 32
+Average WaitingRequest for 11_100.txt: 14.23
+Maximum WaitingRequest for 11_100.txt: 32
+Average WaitingRequest for 12_100.txt: 28.53
+Maximum WaitingRequest for 12_100.txt: 64
+Average WaitingRequest for 13_100.txt: 22.62
+Maximum WaitingRequest for 13_100.txt: 64
+Average WaitingRequest for 14_100.txt: 47.24
+Maximum WaitingRequest for 14_100.txt: 128
+Average WaitingRequest for 15_100.txt: 98.27
+Maximum WaitingRequest for 15_100.txt: 256
+Average WaitingRequest for 16_100.txt: 244.78
+Maximum WaitingRequest for 16_100.txt: 512
+Average WaitingRequest for 17_100.txt: 506.27
+Maximum WaitingRequest for 17_100.txt: 1024
+Average WaitingRequest for 18_100.txt: 333.40
+Maximum WaitingRequest for 18_100.txt: 640
+Average WaitingRequest for 19_100.txt: 132.30
+Maximum WaitingRequest for 19_100.txt: 256
+Average WaitingRequest for 20_100.txt: 63.19
+Maximum WaitingRequest for 20_100.txt: 128
+Averages: [4.4486226497595105, 4.147857142857143, 7.328831168831169, 8.279926335174954, 14.766979362101313, 15.645020362828582, 14.229488536155204, 28.52545786393102, 22.62341504649197, 47.244282134669724, 98.27250786464488, 244.7763266904665, 506.2715517241379, 333.4012161977498, 132.3004821254552, 63.192544768954626]
+Maximum values: [8, 8, 16, 16, 32, 32, 32, 64, 64, 128, 256, 512, 1024, 640, 256, 128]

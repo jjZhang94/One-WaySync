@@ -1,0 +1,46 @@
+[日 11月 24 12:02:17 2024] CPU faults address 139694820032512
+[日 11月 24 12:02:17 2024] finish
+[日 11月 24 12:02:17 2024] CPU faults address 139694817935360
+[日 11月 24 12:02:17 2024] finish
+
+[日 11月 24 12:02:17 2024] entrylist number is 139694820032512
+[日 11月 24 12:02:17 2024] fetch cached_faults 1, num_coalesced_faults 1, numebr replays 0
+[日 11月 24 12:02:17 2024] in outside current entry fault 139694820032512
+[日 11月 24 12:02:17 2024] fault GPU id is 1, meminfo 25161957376
+[日 11月 24 12:02:17 2024] fault GPU id is 1, meminfo 25161957376
+[日 11月 24 12:02:17 2024] access type is 1
+[日 11月 24 12:02:17 2024] new residency 1
+[日 11月 24 12:02:17 2024] service_fault_batch_dispatch is finished
+[日 11月 24 12:02:17 2024] service_fault_batch_dispatch is finished
+[日 11月 24 12:02:17 2024] fetch cached_faults 0, num_coalesced_faults 0, numebr replays 0
+
+[日 11月 24 12:02:17 2024] entrylist number is 139694820032512
+[日 11月 24 12:02:17 2024] fetch cached_faults 1, num_coalesced_faults 1, numebr replays 0
+[日 11月 24 12:02:17 2024] in outside current entry fault 139694820032512
+[日 11月 24 12:02:17 2024] fault GPU id is 9, meminfo 8096776192
+[日 11月 24 12:02:17 2024] fault GPU id is 9, meminfo 8096776192
+[日 11月 24 12:02:17 2024] access type is 1
+[日 11月 24 12:02:17 2024] new residency 9
+[日 11月 24 12:02:17 2024] service_fault_batch_dispatch is finished
+[日 11月 24 12:02:17 2024] service_fault_batch_dispatch is finished
+[日 11月 24 12:02:17 2024] fetch cached_faults 0, num_coalesced_faults 0, numebr replays 0
+
+[日 11月 24 12:02:20 2024] entrylist number is 139694820032512
+[日 11月 24 12:02:20 2024] fetch cached_faults 1, num_coalesced_faults 1, numebr replays 0
+[日 11月 24 12:02:20 2024] in outside current entry fault 139694820032512
+[日 11月 24 12:02:20 2024] fault GPU id is 1, meminfo 25161957376
+[日 11月 24 12:02:20 2024] fault GPU id is 1, meminfo 25161957376
+[日 11月 24 12:02:20 2024] access type is 2
+[日 11月 24 12:02:20 2024] new residency 1
+[日 11月 24 12:02:20 2024] service_fault_batch_dispatch is finished
+[日 11月 24 12:02:20 2024] service_fault_batch_dispatch is finished
+[日 11月 24 12:02:20 2024] entrylist number is 139694817935360
+[日 11月 24 12:02:20 2024] fetch cached_faults 1, num_coalesced_faults 1, numebr replays 0
+[日 11月 24 12:02:20 2024] in outside current entry fault 139694817935360
+[日 11月 24 12:02:20 2024] fault GPU id is 1, meminfo 25161957376
+[日 11月 24 12:02:20 2024] fault GPU id is 1, meminfo 25161957376
+[日 11月 24 12:02:20 2024] access type is 2
+[日 11月 24 12:02:20 2024] new residency 1
+[日 11月 24 12:02:20 2024] service_fault_batch_dispatch is finished
+[日 11月 24 12:02:20 2024] service_fault_batch_dispatch is finished
+[日 11月 24 12:02:20 2024] fetch cached_faults 0, num_coalesced_faults 0, numebr replays 0
